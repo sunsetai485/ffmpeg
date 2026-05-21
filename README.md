@@ -65,15 +65,8 @@ Jibri → upload MP4 → R2 (bucket temporario)
        → transcrição → POST /api/v1/internal/teleconsult/transcript
 ```
 
-## Repositório GitHub (só esta pasta)
+## Repositório GitHub
 
-```bash
-cd ffmpeg-conversor-api
-git init
-git add Dockerfile package.json index.js .dockerignore .gitignore README.md
-git commit -m "feat: API FFmpeg MP3 para n8n"
-git remote add origin git@github.com:SUA_ORG/ffmpeg-conversor-api.git
-git push -u origin main
-```
+**https://github.com/sunsetai485/ffmpeg**
 
-No Easypanel, aponte o serviço para esse repositório (branch `main`, build Dockerfile na raiz).
+No Easypanel: Source → GitHub → `sunsetai485/ffmpeg`, branch `main`, Dockerfile na raiz do repo.
